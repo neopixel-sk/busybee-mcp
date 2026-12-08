@@ -11,7 +11,8 @@
     "Create a new project in BusyBee.Day and break it down into tasks and subtasks"
   ],
   "author": {
-    "name": "BusyBee.Day",
+    "name": "NeoPixel s.r.o.",
+    "email": "info@busybee.day",
     "url": "https://busybee.day"
   },
   "homepage": "https://busybee.day/integrations/mcp",

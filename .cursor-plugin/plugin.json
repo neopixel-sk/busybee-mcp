@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "description": "Manage tasks, projects, documents, databases, time tracking, habits, and daily schedules in BusyBee.Day via MCP.",
   "author": {
-    "name": "BusyBee.Day",
+    "name": "NeoPixel s.r.o.",
+    "email": "info@busybee.day",
     "url": "https://busybee.day"
   },
   "homepage": "https://busybee.day/integrations/mcp",

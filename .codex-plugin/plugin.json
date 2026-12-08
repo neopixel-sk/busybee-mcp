@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "Manage tasks, projects, documents, databases, time tracking, habits, and daily schedules in BusyBee.Day via MCP.",
   "author": {
-    "name": "BusyBee.Day",
+    "name": "NeoPixel s.r.o.",
+    "email": "info@busybee.day",
     "url": "https://busybee.day"
   },
   "homepage": "https://busybee.day/integrations/mcp",
@@ -24,10 +25,10 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "BusyBee.Day",
+    "displayName": "BusyBee.day",
     "shortDescription": "Tasks, projects & day planner",
-    "longDescription": "Connect BusyBee.Day to manage tasks, subtasks, projects, sprints, goals, documents, databases, habits, time tracking, and AI-assisted day planning over MCP.",
-    "developerName": "BusyBee.Day",
+    "longDescription": "Connect BusyBee.day to manage tasks, subtasks, projects, sprints, goals, documents, databases, habits, time tracking, and AI-assisted day planning over MCP.",
+    "developerName": "NeoPixel s.r.o.",
     "category": "Productivity",
     "capabilities": [
       "Interactive",
