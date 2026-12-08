@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "busybee",
+  "displayName": "BusyBee.Day",
+  "version": "1.0.0",
+  "description": "Manage tasks, projects, documents, databases, time tracking, habits, and daily schedules in BusyBee.Day via MCP.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Plan my day in BusyBee.Day based on my task priorities and focus time",
+    "Summarize my overdue tasks and active projects in BusyBee.Day",
+    "Create a new project in BusyBee.Day and break it down into tasks and subtasks"
+  ],
+  "author": {
+    "name": "BusyBee.Day",
+    "url": "https://busybee.day"
+  },
+  "homepage": "https://busybee.day/integrations/mcp",
+  "repository": "https://github.com/neopixel-sk/busybee-mcp",
+  "license": "MIT",
+  "keywords": [
+    "busybee",
+    "tasks",
+    "projects",
+    "planner",
+    "productivity",
+    "time-tracking",
+    "documents",
+    "databases",
+    "habits",
+    "mcp"
+  ]
+}

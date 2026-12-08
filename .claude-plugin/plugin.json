@@ -1,0 +1,26 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "busybee",
+  "displayName": "BusyBee.Day",
+  "version": "1.0.0",
+  "description": "Manage tasks, projects, documents, databases, time tracking, habits, and daily schedules in BusyBee.Day via MCP.",
+  "author": {
+    "name": "BusyBee.Day",
+    "url": "https://busybee.day"
+  },
+  "homepage": "https://busybee.day/integrations/mcp",
+  "repository": "https://github.com/neopixel-sk/busybee-mcp",
+  "license": "MIT",
+  "keywords": [
+    "busybee",
+    "tasks",
+    "projects",
+    "planner",
+    "productivity",
+    "time-tracking",
+    "documents",
+    "databases",
+    "habits",
+    "mcp"
+  ]
+}

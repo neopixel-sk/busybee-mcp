@@ -1,0 +1,11 @@
+{
+  "name": "busybee-day",
+  "version": "1.0.0",
+  "description": "Manage tasks, projects, documents, databases, time tracking, habits, and daily schedules in BusyBee.Day via MCP.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "busybee": {
+      "httpUrl": "https://api.busybee.day/mcp"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "busybee",
+  "version": "1.0.0",
+  "description": "Manage tasks, projects, documents, databases, time tracking, habits, and daily schedules in BusyBee.Day via MCP.",
+  "author": {
+    "name": "BusyBee.Day",
+    "url": "https://busybee.day"
+  },
+  "homepage": "https://busybee.day/integrations/mcp",
+  "repository": "https://github.com/neopixel-sk/busybee-mcp",
+  "license": "MIT",
+  "keywords": [
+    "busybee",
+    "tasks",
+    "projects",
+    "planner",
+    "productivity",
+    "time-tracking",
+    "documents",
+    "databases",
+    "habits",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "BusyBee.Day",
+    "shortDescription": "Tasks, projects & day planner",
+    "longDescription": "Connect BusyBee.Day to manage tasks, subtasks, projects, sprints, goals, documents, databases, habits, time tracking, and AI-assisted day planning over MCP.",
+    "developerName": "BusyBee.Day",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Plan my day in BusyBee.Day based on my task priorities and focus time",
+      "Summarize my overdue tasks and active projects in BusyBee.Day",
+      "Create a new project in BusyBee.Day and break it down into tasks and subtasks"
+    ],
+    "brandColor": "#F5AF26",
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.png"
+  }
+}

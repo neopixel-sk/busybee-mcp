@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "busybee": {
+      "serverUrl": "https://api.busybee.day/mcp"
+    }
+  }
+}
